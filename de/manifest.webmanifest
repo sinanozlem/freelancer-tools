@@ -1,0 +1,29 @@
+{
+ "name": "Freelancer Stundensatz-Rechner",
+ "short_name": "Stundensatz",
+ "lang": "de-DE",
+ "start_url": "/de/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F6F8FA",
+ "theme_color": "#2F4F6F",
+ "description": "Kostenloser Stundensatz-Rechner für Freelancer und Selbstständige: Wunsch-Nettoeinkommen, Kosten, Steuern und Urlaub eingeben und den Mindest-Stunden- und Tagessatz erhalten. Ohne Anmeldung, offline nutzbar.",
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "name": "Calculateur de tarif freelance",
+ "short_name": "TJM freelance",
+ "lang": "fr-FR",
+ "start_url": "/fr/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F6F8FA",
+ "theme_color": "#2F4F6F",
+ "description": "Calculateur gratuit de taux horaire et de TJM pour freelances et indépendants : saisissez le revenu net souhaité, vos charges, impôts et congés, et obtenez votre tarif minimum. Sans inscription, fonctionne hors ligne.",
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

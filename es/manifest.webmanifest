@@ -1,0 +1,29 @@
+{
+ "name": "Calculadora de tarifas freelance",
+ "short_name": "Tarifa",
+ "lang": "es-ES",
+ "start_url": "/es/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F6F8FA",
+ "theme_color": "#2F4F6F",
+ "description": "Calculadora gratuita de tarifas para freelancers y autónomos: introduce el ingreso neto que quieres, tus gastos, impuestos y vacaciones y obtén tu tarifa mínima por hora y por día. Sin registro, funciona sin conexión.",
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

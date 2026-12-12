@@ -1,0 +1,29 @@
+{
+ "name": "Calculadora de preço freelancer",
+ "short_name": "Valor/hora",
+ "lang": "pt-BR",
+ "start_url": "/pt/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F6F8FA",
+ "theme_color": "#2F4F6F",
+ "description": "Calculadora grátis de valor da hora para freelancers e autônomos: informe a renda líquida que deseja, seus custos, impostos e férias e descubra o valor mínimo por hora e por dia. Sem cadastro, funciona offline.",
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
