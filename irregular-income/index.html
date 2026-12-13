@@ -13,14 +13,14 @@
 <meta name="theme-color" content="#2F4F6F">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/app.css?v=e8a4f95a">
+<link rel="stylesheet" href="/app.css?v=b354140b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Irregular income planner", "url": "https://freelancer.pranatalents.com/irregular-income/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "en-US", "description": "Free tool for freelancers with irregular income: enter your last 12 months and see a safe monthly salary to pay yourself, tax to set aside and the emergency buffer you need.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why pay myself a fixed salary?", "acceptedAnswer": {"@type": "Answer", "text": "A fixed monthly amount makes personal budgeting possible. The business account absorbs the ups and downs, so a bad month does not become a personal crisis."}}, {"@type": "Question", "name": "How big should my buffer be?", "acceptedAnswer": {"@type": "Answer", "text": "Start with 3 months of personal expenses. If your income swings more than 40%, aim for 6 months."}}, {"@type": "Question", "name": "Is my data saved or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser and your numbers stay on your device."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/">Freelance Rate Calculator</a>
-<nav><a href="/">Hourly rate calculator</a><a href="/irregular-income/" aria-current="page">Irregular income planner</a></nav>
+<nav><a href="/">Hourly rate calculator</a><a href="/irregular-income/" aria-current="page">Irregular income planner</a><a href="/rates-by-profession/">Rates by profession</a></nav>
 <select id="lang" aria-label="Language"><option value="/irregular-income/" selected>English</option><option value="/tr/duzensiz-gelir/">Türkçe</option><option value="/de/unregelmaessiges-einkommen/">Deutsch</option><option value="/es/ingresos-irregulares/">Español</option><option value="/fr/revenus-irreguliers/">Français</option><option value="/pt/renda-variavel/">Português</option></select>
 </div></header>
 <main class="wrap">
@@ -35,12 +35,13 @@
 <a class="btn" href="https://sinanozlem.gumroad.com/l/freelancer-finance-kit" rel="noopener" target="_blank">Get the kit · $24</a></aside>
 <section class="txt"><h2>How it is calculated</h2><p>Safe salary = average of your 3 lowest months after tax. In good months, keep the extra in a buffer account; in bad months, top up your salary from it. Volatility = standard deviation ÷ average.</p>
 <h2>FAQ</h2><details><summary>Why pay myself a fixed salary?</summary><p>A fixed monthly amount makes personal budgeting possible. The business account absorbs the ups and downs, so a bad month does not become a personal crisis.</p></details><details><summary>How big should my buffer be?</summary><p>Start with 3 months of personal expenses. If your income swings more than 40%, aim for 6 months.</p></details><details><summary>Is my data saved or sent anywhere?</summary><p>No. Everything runs in your browser and your numbers stay on your device.</p></details>
-<p>Other free tool: <a href="/">Hourly rate calculator</a></p></section>
+<p>Other free tool: <a href="/">Hourly rate calculator</a></p>
+<h2>Other professions</h2><ul class="profs"><li><a href="/web-developer-rate/">Web developer</a></li><li><a href="/graphic-designer-rate/">Graphic designer</a></li><li><a href="/copywriter-rate/">Copywriter / content writer</a></li><li><a href="/translator-rate/">Translator</a></li><li><a href="/video-editor-rate/">Video editor</a></li><li><a href="/photographer-rate/">Photographer</a></li><li><a href="/social-media-manager-rate/">Social media manager</a></li><li><a href="/virtual-assistant-rate/">Virtual assistant</a></li></ul></section>
 <p class="disc">This tool is for general information only and is not tax, legal or financial advice. You are solely responsible for complying with the tax and legal rules of your country.</p>
 <button id="install" class="ghost" hidden>Install app</button>
 </main>
 <footer class="wrap foot">© Freelance Rate Calculator</footer>
-<script>window.CFG={"kind": "income", "locale": "en-US", "cur": "USD", "yes": "Yes", "no": "Not yet: build a buffer or raise your rate", "defaults": {"net": 60000, "exp": 5000, "tax": 25, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 2000, "itax": 25, "months": [4200, 6100, 2800, 5300, 7400, 3900, 2500, 6800, 5100, 4600, 3300, 5900]}, "key": "fr-en-income"};</script>
-<script src="/app.js?v=e8a4f95a" defer></script>
+<script>window.CFG={"kind": "income", "mode": null, "locale": "en-US", "cur": "USD", "yes": "Yes", "no": "Not yet: build a buffer or raise your rate", "defaults": {"net": 60000, "exp": 5000, "tax": 25, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 2000, "itax": 25, "months": [4200, 6100, 2800, 5300, 7400, 3900, 2500, 6800, 5100, 4600, 3300, 5900]}, "key": "fr-en-income"};</script>
+<script src="/app.js?v=b354140b" defer></script>
 </body>
 </html>

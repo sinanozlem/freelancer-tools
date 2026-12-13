@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Writer Rate Calculator (Free) – Price per Word from Your Hourly Rate</title>
+<meta name="description" content="Calculate your minimum hourly rate as a freelance copywriter or content writer and convert it into a price per word. Free, no sign-up.">
+<link rel="canonical" href="https://freelancer.pranatalents.com/copywriter-rate/">
+<link rel="alternate" hreflang="en" href="https://freelancer.pranatalents.com/copywriter-rate/"><link rel="alternate" hreflang="tr" href="https://freelancer.pranatalents.com/tr/metin-yazari-ucret/"><link rel="alternate" hreflang="de" href="https://freelancer.pranatalents.com/de/texter-honorar/"><link rel="alternate" hreflang="es" href="https://freelancer.pranatalents.com/es/tarifa-redactor/"><link rel="alternate" hreflang="fr" href="https://freelancer.pranatalents.com/fr/tarif-redacteur-web/"><link rel="alternate" hreflang="pt" href="https://freelancer.pranatalents.com/pt/preco-redator/"><link rel="alternate" hreflang="x-default" href="https://freelancer.pranatalents.com/copywriter-rate/">
+<meta property="og:type" content="website"><meta property="og:title" content="Freelance Writer Rate Calculator (Free) – Price per Word from Your Hourly Rate">
+<meta property="og:description" content="Calculate your minimum hourly rate as a freelance copywriter or content writer and convert it into a price per word. Free, no sign-up."><meta property="og:url" content="https://freelancer.pranatalents.com/copywriter-rate/">
+<meta property="og:image" content="https://freelancer.pranatalents.com/icons/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2F4F6F">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/app.css?v=b354140b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Freelance copywriter rate calculator", "url": "https://freelancer.pranatalents.com/copywriter-rate/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "en-US", "description": "Calculate your minimum hourly rate as a freelance copywriter or content writer and convert it into a price per word. Free, no sign-up.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my rate higher than my old salary per hour?", "acceptedAnswer": {"@type": "Answer", "text": "As a freelancer you pay your own tax, equipment and holidays, and only part of your working time is billable. The rate has to cover all of that, so it is usually 1.5–2.5× an employee's hourly pay."}}, {"@type": "Question", "name": "What billable share should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Most freelancers bill 50–70% of their working hours. If you are just starting or spend a lot of time finding clients, use 50% or less."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/">Freelance Rate Calculator</a>
+<nav><a href="/">Hourly rate calculator</a><a href="/irregular-income/">Irregular income planner</a><a href="/rates-by-profession/" aria-current="page">Rates by profession</a></nav>
+<select id="lang" aria-label="Language"><option value="/copywriter-rate/" selected>English</option><option value="/tr/metin-yazari-ucret/">Türkçe</option><option value="/de/texter-honorar/">Deutsch</option><option value="/es/tarifa-redactor/">Español</option><option value="/fr/tarif-redacteur-web/">Français</option><option value="/pt/preco-redator/">Português</option></select>
+</div></header>
+<main class="wrap">
+<h1>Freelance copywriter rate calculator</h1>
+<p class="lead">Many writing clients pay per word or per article. Enter how many finished words you really produce per hour, including research and edits, to get your minimum per-word price.</p>
+<p class="priv">Free, no sign-up. Your numbers never leave your device.</p>
+<div class="grid">
+<section class="card" id="form"><label class="f"><span class="l">Take-home income you want per year</span><input id="net" type="number" inputmode="decimal" min="0" step="any" value="60000"><small>After tax and business costs.</small></label><label class="f"><span class="l">Business expenses per year</span><input id="exp" type="number" inputmode="decimal" min="0" step="any" value="3000"><small>Software, equipment, insurance, accountant.</small></label><label class="f"><span class="l">Estimated tax rate on profit (%)</span><input id="tax" type="number" inputmode="decimal" min="0" step="any" value="25"><small>Your own estimate: income tax plus social contributions.</small></label><label class="f"><span class="l">Safety margin (%)</span><input id="margin" type="number" inputmode="decimal" min="0" step="any" value="10"><small>Covers slow months and late payers.</small></label><label class="f"><span class="l">Weeks off per year</span><input id="off" type="number" inputmode="decimal" min="0" step="1" value="7"><small>Holidays, public holidays and sick days.</small></label><label class="f"><span class="l">Working hours per week</span><input id="hours" type="number" inputmode="decimal" min="0" step="1" value="40"><small>All work: billable and non-billable.</small></label><label class="f"><span class="l">Billable share of hours (%)</span><input id="bill" type="number" inputmode="decimal" min="0" step="1" value="55"><small>Admin, sales and learning cannot be invoiced. Typical: 50–70%.</small></label><label class="f"><span class="l">Finished words per hour (incl. research &amp; edits)</span><input id="unit" type="number" inputmode="decimal" min="0" step="10" value="400"><small></small></label><button type="button" id="reset" class="ghost">Reset example</button></section>
+<section class="card res" aria-live="polite"><div class="o big"><span>Minimum price per word</span><b id="o_unit">–</b></div><div class="o big"><span>Minimum hourly rate</span><b id="o_hour">–</b></div><div class="o big"><span>Minimum day rate (8 billable hours)</span><b id="o_day">–</b></div><div class="o"><span>Monthly revenue target</span><b id="o_month">–</b></div><div class="o"><span>Yearly revenue needed</span><b id="o_year">–</b></div><div class="o"><span>Billable hours per year</span><b id="o_bh">–</b></div></section>
+</div>
+<aside class="cta"><h2>Want the full spreadsheet kit?</h2><p>The Freelancer Finance Kit has an irregular-income budget with a yearly dashboard, an invoice generator with payment tracking and a rate calculator with scenarios. Excel and Google Sheets.</p>
+<a class="btn" href="https://sinanozlem.gumroad.com/l/freelancer-finance-kit" rel="noopener" target="_blank">Get the kit · $24</a></aside>
+<section class="txt"><h2>Pricing tips</h2><p>Do not use your typing speed. A 1,000-word article that takes 2.5 hours from brief to final edit means 400 words per hour. Technical, legal or SEO-heavy topics are slower, so price them with a lower words-per-hour figure.</p><p>Per-word pricing rewards you for getting faster, while hourly pricing does not. Once you know your floor, you can also quote per article: multiply the per-word price by the target length and round up.</p>
+<h2>FAQ</h2><details><summary>Why is my rate higher than my old salary per hour?</summary><p>As a freelancer you pay your own tax, equipment and holidays, and only part of your working time is billable. The rate has to cover all of that, so it is usually 1.5–2.5× an employee&#x27;s hourly pay.</p></details><details><summary>What billable share should I use?</summary><p>Most freelancers bill 50–70% of their working hours. If you are just starting or spend a lot of time finding clients, use 50% or less.</p></details>
+<p>Other free tool: <a href="/irregular-income/">Irregular income planner</a></p>
+<h2>Other professions</h2><ul class="profs"><li><a href="/web-developer-rate/">Web developer</a></li><li><a href="/graphic-designer-rate/">Graphic designer</a></li><li><a href="/translator-rate/">Translator</a></li><li><a href="/video-editor-rate/">Video editor</a></li><li><a href="/photographer-rate/">Photographer</a></li><li><a href="/social-media-manager-rate/">Social media manager</a></li><li><a href="/virtual-assistant-rate/">Virtual assistant</a></li></ul></section>
+<p class="disc">This tool is for general information only and is not tax, legal or financial advice. You are solely responsible for complying with the tax and legal rules of your country.</p>
+<button id="install" class="ghost" hidden>Install app</button>
+</main>
+<footer class="wrap foot">© Freelance Rate Calculator</footer>
+<script>window.CFG={"kind": "rate", "mode": "per", "locale": "en-US", "cur": "USD", "yes": "Yes", "no": "Not yet: build a buffer or raise your rate", "defaults": {"net": 60000, "exp": 3000, "tax": 25, "margin": 10, "off": 7, "hours": 40, "bill": 55, "mexp": 2000, "itax": 25, "months": [4200, 6100, 2800, 5300, 7400, 3900, 2500, 6800, 5100, 4600, 3300, 5900], "unit": 400}, "key": "fr-en-copy"};</script>
+<script src="/app.js?v=b354140b" defer></script>
+</body>
+</html>

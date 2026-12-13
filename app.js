@@ -1,6 +1,7 @@
 (function () {
   var C = window.CFG, $ = function (id) { return document.getElementById(id); };
   var money = new Intl.NumberFormat(C.locale, { style: "currency", currency: C.cur, maximumFractionDigits: 0 });
+  var money2 = new Intl.NumberFormat(C.locale, { style: "currency", currency: C.cur, minimumFractionDigits: 2, maximumFractionDigits: 2 });
   var num = new Intl.NumberFormat(C.locale, { maximumFractionDigits: 0 });
   var pct = new Intl.NumberFormat(C.locale, { style: "percent", maximumFractionDigits: 0 });
   var inputs = Array.prototype.slice.call(document.querySelectorAll("#form input"));
@@ -15,6 +16,10 @@
     var hour = bh > 0 ? revenue / bh : 0;
     show("o_hour", hour, money); show("o_day", hour * 8, money);
     show("o_month", revenue / 12, money); show("o_year", revenue, money); show("o_bh", bh, num);
+    if (C.mode && $("o_unit")) {
+      var u = v("unit"), x = C.mode === "per" ? (u > 0 ? hour / u : 0) : hour * u;
+      show("o_unit", x, x < 100 ? money2 : money);
+    }
   }
 
   function income() {

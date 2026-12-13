@@ -13,14 +13,14 @@
 <meta name="theme-color" content="#2F4F6F">
 <link rel="manifest" href="/fr/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/app.css?v=e8a4f95a">
+<link rel="stylesheet" href="/app.css?v=b354140b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Planificateur de revenus irréguliers", "url": "https://freelancer.pranatalents.com/fr/revenus-irreguliers/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "fr-FR", "description": "Outil gratuit pour indépendants aux revenus irréguliers : saisissez vos 12 derniers mois et obtenez un salaire mensuel sûr, la somme à mettre de côté pour les impôts et l'épargne de précaution nécessaire.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pourquoi se verser un salaire fixe ?", "acceptedAnswer": {"@type": "Answer", "text": "Un montant mensuel fixe rend possible un budget personnel. Le compte professionnel absorbe les variations et un mauvais mois ne devient pas une crise personnelle."}}, {"@type": "Question", "name": "Quelle taille pour ma réserve ?", "acceptedAnswer": {"@type": "Answer", "text": "Commencez par 3 mois de dépenses personnelles. Si vos revenus varient de plus de 40 %, visez 6 mois."}}, {"@type": "Question", "name": "Mes données sont-elles enregistrées ou envoyées ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Tout fonctionne dans votre navigateur et vos chiffres restent sur votre appareil."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/fr/">Calculateur de tarif freelance</a>
-<nav><a href="/fr/">Calculateur de taux horaire et TJM</a><a href="/fr/revenus-irreguliers/" aria-current="page">Planificateur de revenus irréguliers</a></nav>
+<nav><a href="/fr/">Calculateur de taux horaire et TJM</a><a href="/fr/revenus-irreguliers/" aria-current="page">Planificateur de revenus irréguliers</a><a href="/fr/tarifs-par-metier/">Tarifs par métier</a></nav>
 <select id="lang" aria-label="Langue"><option value="/irregular-income/">English</option><option value="/tr/duzensiz-gelir/">Türkçe</option><option value="/de/unregelmaessiges-einkommen/">Deutsch</option><option value="/es/ingresos-irregulares/">Español</option><option value="/fr/revenus-irreguliers/" selected>Français</option><option value="/pt/renda-variavel/">Português</option></select>
 </div></header>
 <main class="wrap">
@@ -35,12 +35,13 @@
 <a class="btn" href="https://sinanozlem.gumroad.com/l/kit-finances-freelance" rel="noopener" target="_blank">Voir le kit · 24 $</a></aside>
 <section class="txt"><h2>Méthode de calcul</h2><p>Salaire sûr = moyenne de vos 3 mois les plus faibles après impôts. Les bons mois, placez le surplus sur un compte de réserve ; les mois creux, complétez votre salaire avec. Variabilité = écart-type ÷ moyenne.</p>
 <h2>FAQ</h2><details><summary>Pourquoi se verser un salaire fixe ?</summary><p>Un montant mensuel fixe rend possible un budget personnel. Le compte professionnel absorbe les variations et un mauvais mois ne devient pas une crise personnelle.</p></details><details><summary>Quelle taille pour ma réserve ?</summary><p>Commencez par 3 mois de dépenses personnelles. Si vos revenus varient de plus de 40 %, visez 6 mois.</p></details><details><summary>Mes données sont-elles enregistrées ou envoyées ?</summary><p>Non. Tout fonctionne dans votre navigateur et vos chiffres restent sur votre appareil.</p></details>
-<p>Autre outil gratuit : <a href="/fr/">Calculateur de taux horaire et TJM</a></p></section>
+<p>Autre outil gratuit : <a href="/fr/">Calculateur de taux horaire et TJM</a></p>
+<h2>Autres métiers</h2><ul class="profs"><li><a href="/fr/tarif-developpeur-web/">Développeur web</a></li><li><a href="/fr/tarif-graphiste-freelance/">Graphiste</a></li><li><a href="/fr/tarif-redacteur-web/">Rédacteur / copywriter</a></li><li><a href="/fr/tarif-traducteur/">Traducteur</a></li><li><a href="/fr/tarif-monteur-video/">Monteur vidéo</a></li><li><a href="/fr/tarif-photographe/">Photographe</a></li><li><a href="/fr/tarif-community-manager/">Community manager</a></li><li><a href="/fr/tarif-assistante-virtuelle/">Assistant virtuel</a></li></ul></section>
 <p class="disc">Cet outil est fourni à titre d&#x27;information générale et ne constitue pas un conseil fiscal, juridique ou financier. Vous êtes seul responsable du respect des règles fiscales et légales de votre pays.</p>
 <button id="install" class="ghost" hidden>Installer l&#x27;app</button>
 </main>
 <footer class="wrap foot">© Calculateur de tarif freelance</footer>
-<script>window.CFG={"kind": "income", "locale": "fr-FR", "cur": "EUR", "yes": "Oui", "no": "Pas encore : constituez une réserve ou augmentez votre tarif", "defaults": {"net": 36000, "exp": 4000, "tax": 30, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1400, "itax": 30, "months": [3100, 4500, 2000, 3900, 5500, 2900, 1800, 5000, 3800, 3400, 2400, 4400]}, "key": "fr-fr-income"};</script>
-<script src="/app.js?v=e8a4f95a" defer></script>
+<script>window.CFG={"kind": "income", "mode": null, "locale": "fr-FR", "cur": "EUR", "yes": "Oui", "no": "Pas encore : constituez une réserve ou augmentez votre tarif", "defaults": {"net": 36000, "exp": 4000, "tax": 30, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1400, "itax": 30, "months": [3100, 4500, 2000, 3900, 5500, 2900, 1800, 5000, 3800, 3400, 2400, 4400]}, "key": "fr-fr-income"};</script>
+<script src="/app.js?v=b354140b" defer></script>
 </body>
 </html>

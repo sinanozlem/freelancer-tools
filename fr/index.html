@@ -13,14 +13,14 @@
 <meta name="theme-color" content="#2F4F6F">
 <link rel="manifest" href="/fr/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/app.css?v=e8a4f95a">
+<link rel="stylesheet" href="/app.css?v=b354140b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur de taux horaire et de TJM freelance", "url": "https://freelancer.pranatalents.com/fr/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "fr-FR", "description": "Calculateur gratuit de taux horaire et de TJM pour freelances et indépendants : saisissez le revenu net souhaité, vos charges, impôts et congés, et obtenez votre tarif minimum. Sans inscription, fonctionne hors ligne.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pourquoi mon tarif est-il plus élevé que mon ancien salaire horaire ?", "acceptedAnswer": {"@type": "Answer", "text": "En freelance, vous payez vous-même vos impôts, votre matériel et vos congés, et seule une partie de votre temps est facturable. Le tarif doit tout couvrir : il vaut donc souvent 1,5 à 2,5 fois le salaire horaire d'un salarié."}}, {"@type": "Question", "name": "Quelle part facturable dois-je utiliser ?", "acceptedAnswer": {"@type": "Answer", "text": "La plupart des freelances facturent 50 à 70 % de leur temps de travail. Si vous débutez ou passez beaucoup de temps à prospecter, prenez 50 % ou moins."}}, {"@type": "Question", "name": "Mes données sont-elles enregistrées ou envoyées ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Tout est calculé dans votre navigateur. Vos dernières saisies sont seulement conservées sur votre appareil."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/fr/">Calculateur de tarif freelance</a>
-<nav><a href="/fr/" aria-current="page">Calculateur de taux horaire et TJM</a><a href="/fr/revenus-irreguliers/">Planificateur de revenus irréguliers</a></nav>
+<nav><a href="/fr/" aria-current="page">Calculateur de taux horaire et TJM</a><a href="/fr/revenus-irreguliers/">Planificateur de revenus irréguliers</a><a href="/fr/tarifs-par-metier/">Tarifs par métier</a></nav>
 <select id="lang" aria-label="Langue"><option value="/">English</option><option value="/tr/">Türkçe</option><option value="/de/">Deutsch</option><option value="/es/">Español</option><option value="/fr/" selected>Français</option><option value="/pt/">Português</option></select>
 </div></header>
 <main class="wrap">
@@ -35,12 +35,13 @@
 <a class="btn" href="https://sinanozlem.gumroad.com/l/kit-finances-freelance" rel="noopener" target="_blank">Voir le kit · 24 $</a></aside>
 <section class="txt"><h2>Méthode de calcul</h2><p>Bénéfice avant impôts = net ÷ (1 − taux). Chiffre d&#x27;affaires = (bénéfice + frais) × (1 + marge). Heures facturables = (52 − semaines non travaillées) × heures par semaine × part facturable. Taux horaire = chiffre d&#x27;affaires ÷ heures facturables.</p>
 <h2>FAQ</h2><details><summary>Pourquoi mon tarif est-il plus élevé que mon ancien salaire horaire ?</summary><p>En freelance, vous payez vous-même vos impôts, votre matériel et vos congés, et seule une partie de votre temps est facturable. Le tarif doit tout couvrir : il vaut donc souvent 1,5 à 2,5 fois le salaire horaire d&#x27;un salarié.</p></details><details><summary>Quelle part facturable dois-je utiliser ?</summary><p>La plupart des freelances facturent 50 à 70 % de leur temps de travail. Si vous débutez ou passez beaucoup de temps à prospecter, prenez 50 % ou moins.</p></details><details><summary>Mes données sont-elles enregistrées ou envoyées ?</summary><p>Non. Tout est calculé dans votre navigateur. Vos dernières saisies sont seulement conservées sur votre appareil.</p></details>
-<p>Autre outil gratuit : <a href="/fr/revenus-irreguliers/">Planificateur de revenus irréguliers</a></p></section>
+<p>Autre outil gratuit : <a href="/fr/revenus-irreguliers/">Planificateur de revenus irréguliers</a></p>
+<h2>Autres métiers</h2><ul class="profs"><li><a href="/fr/tarif-developpeur-web/">Développeur web</a></li><li><a href="/fr/tarif-graphiste-freelance/">Graphiste</a></li><li><a href="/fr/tarif-redacteur-web/">Rédacteur / copywriter</a></li><li><a href="/fr/tarif-traducteur/">Traducteur</a></li><li><a href="/fr/tarif-monteur-video/">Monteur vidéo</a></li><li><a href="/fr/tarif-photographe/">Photographe</a></li><li><a href="/fr/tarif-community-manager/">Community manager</a></li><li><a href="/fr/tarif-assistante-virtuelle/">Assistant virtuel</a></li></ul></section>
 <p class="disc">Cet outil est fourni à titre d&#x27;information générale et ne constitue pas un conseil fiscal, juridique ou financier. Vous êtes seul responsable du respect des règles fiscales et légales de votre pays.</p>
 <button id="install" class="ghost" hidden>Installer l&#x27;app</button>
 </main>
 <footer class="wrap foot">© Calculateur de tarif freelance</footer>
-<script>window.CFG={"kind": "rate", "locale": "fr-FR", "cur": "EUR", "yes": "Oui", "no": "Pas encore : constituez une réserve ou augmentez votre tarif", "defaults": {"net": 36000, "exp": 4000, "tax": 30, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1400, "itax": 30, "months": [3100, 4500, 2000, 3900, 5500, 2900, 1800, 5000, 3800, 3400, 2400, 4400]}, "key": "fr-fr-rate"};</script>
-<script src="/app.js?v=e8a4f95a" defer></script>
+<script>window.CFG={"kind": "rate", "mode": null, "locale": "fr-FR", "cur": "EUR", "yes": "Oui", "no": "Pas encore : constituez une réserve ou augmentez votre tarif", "defaults": {"net": 36000, "exp": 4000, "tax": 30, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1400, "itax": 30, "months": [3100, 4500, 2000, 3900, 5500, 2900, 1800, 5000, 3800, 3400, 2400, 4400]}, "key": "fr-fr-rate"};</script>
+<script src="/app.js?v=b354140b" defer></script>
 </body>
 </html>

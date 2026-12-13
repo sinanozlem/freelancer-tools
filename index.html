@@ -13,14 +13,14 @@
 <meta name="theme-color" content="#2F4F6F">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/app.css?v=e8a4f95a">
+<link rel="stylesheet" href="/app.css?v=b354140b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Freelance hourly rate calculator", "url": "https://freelancer.pranatalents.com/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "en-US", "description": "Free freelance rate calculator: enter the income you want, your expenses, tax and holidays and get your minimum hourly and day rate. No sign-up, works offline.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my rate higher than my old salary per hour?", "acceptedAnswer": {"@type": "Answer", "text": "As a freelancer you pay your own tax, equipment and holidays, and only part of your working time is billable. The rate has to cover all of that, so it is usually 1.5–2.5× an employee's hourly pay."}}, {"@type": "Question", "name": "What billable share should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Most freelancers bill 50–70% of their working hours. If you are just starting or spend a lot of time finding clients, use 50% or less."}}, {"@type": "Question", "name": "Is my data saved or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything is calculated in your browser. Your last inputs are only stored on your own device so you do not have to type them again."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/">Freelance Rate Calculator</a>
-<nav><a href="/" aria-current="page">Hourly rate calculator</a><a href="/irregular-income/">Irregular income planner</a></nav>
+<nav><a href="/" aria-current="page">Hourly rate calculator</a><a href="/irregular-income/">Irregular income planner</a><a href="/rates-by-profession/">Rates by profession</a></nav>
 <select id="lang" aria-label="Language"><option value="/" selected>English</option><option value="/tr/">Türkçe</option><option value="/de/">Deutsch</option><option value="/es/">Español</option><option value="/fr/">Français</option><option value="/pt/">Português</option></select>
 </div></header>
 <main class="wrap">
@@ -35,12 +35,13 @@
 <a class="btn" href="https://sinanozlem.gumroad.com/l/freelancer-finance-kit" rel="noopener" target="_blank">Get the kit · $24</a></aside>
 <section class="txt"><h2>How it is calculated</h2><p>Profit before tax = take-home ÷ (1 − tax rate). Revenue = (profit + expenses) × (1 + margin). Billable hours = (52 − weeks off) × hours per week × billable share. Hourly rate = revenue ÷ billable hours.</p>
 <h2>FAQ</h2><details><summary>Why is my rate higher than my old salary per hour?</summary><p>As a freelancer you pay your own tax, equipment and holidays, and only part of your working time is billable. The rate has to cover all of that, so it is usually 1.5–2.5× an employee&#x27;s hourly pay.</p></details><details><summary>What billable share should I use?</summary><p>Most freelancers bill 50–70% of their working hours. If you are just starting or spend a lot of time finding clients, use 50% or less.</p></details><details><summary>Is my data saved or sent anywhere?</summary><p>No. Everything is calculated in your browser. Your last inputs are only stored on your own device so you do not have to type them again.</p></details>
-<p>Other free tool: <a href="/irregular-income/">Irregular income planner</a></p></section>
+<p>Other free tool: <a href="/irregular-income/">Irregular income planner</a></p>
+<h2>Other professions</h2><ul class="profs"><li><a href="/web-developer-rate/">Web developer</a></li><li><a href="/graphic-designer-rate/">Graphic designer</a></li><li><a href="/copywriter-rate/">Copywriter / content writer</a></li><li><a href="/translator-rate/">Translator</a></li><li><a href="/video-editor-rate/">Video editor</a></li><li><a href="/photographer-rate/">Photographer</a></li><li><a href="/social-media-manager-rate/">Social media manager</a></li><li><a href="/virtual-assistant-rate/">Virtual assistant</a></li></ul></section>
 <p class="disc">This tool is for general information only and is not tax, legal or financial advice. You are solely responsible for complying with the tax and legal rules of your country.</p>
 <button id="install" class="ghost" hidden>Install app</button>
 </main>
 <footer class="wrap foot">© Freelance Rate Calculator</footer>
-<script>window.CFG={"kind": "rate", "locale": "en-US", "cur": "USD", "yes": "Yes", "no": "Not yet: build a buffer or raise your rate", "defaults": {"net": 60000, "exp": 5000, "tax": 25, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 2000, "itax": 25, "months": [4200, 6100, 2800, 5300, 7400, 3900, 2500, 6800, 5100, 4600, 3300, 5900]}, "key": "fr-en-rate"};</script>
-<script src="/app.js?v=e8a4f95a" defer></script>
+<script>window.CFG={"kind": "rate", "mode": null, "locale": "en-US", "cur": "USD", "yes": "Yes", "no": "Not yet: build a buffer or raise your rate", "defaults": {"net": 60000, "exp": 5000, "tax": 25, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 2000, "itax": 25, "months": [4200, 6100, 2800, 5300, 7400, 3900, 2500, 6800, 5100, 4600, 3300, 5900]}, "key": "fr-en-rate"};</script>
+<script src="/app.js?v=b354140b" defer></script>
 </body>
 </html>

@@ -13,14 +13,14 @@
 <meta name="theme-color" content="#2F4F6F">
 <link rel="manifest" href="/de/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/app.css?v=e8a4f95a">
+<link rel="stylesheet" href="/app.css?v=b354140b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Planer für unregelmäßiges Einkommen", "url": "https://freelancer.pranatalents.com/de/unregelmaessiges-einkommen/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "de-DE", "description": "Kostenloses Tool für Selbstständige mit schwankendem Einkommen: letzte 12 Monate eingeben und ein sicheres Monatsgehalt, die Steuerrücklage und den nötigen Notgroschen sehen.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum sollte ich mir ein festes Gehalt zahlen?", "acceptedAnswer": {"@type": "Answer", "text": "Ein fester Monatsbetrag macht private Budgetplanung möglich. Das Geschäftskonto fängt die Schwankungen ab, und ein schwacher Monat wird nicht zur privaten Krise."}}, {"@type": "Question", "name": "Wie groß sollte mein Puffer sein?", "acceptedAnswer": {"@type": "Answer", "text": "Beginnen Sie mit 3 Monaten privater Ausgaben. Schwankt Ihr Einkommen um mehr als 40 %, peilen Sie 6 Monate an."}}, {"@type": "Question", "name": "Werden meine Daten gespeichert oder übertragen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Alles läuft in Ihrem Browser, Ihre Zahlen bleiben auf Ihrem Gerät."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/de/">Freelancer Stundensatz-Rechner</a>
-<nav><a href="/de/">Stundensatz-Rechner</a><a href="/de/unregelmaessiges-einkommen/" aria-current="page">Planer für schwankendes Einkommen</a></nav>
+<nav><a href="/de/">Stundensatz-Rechner</a><a href="/de/unregelmaessiges-einkommen/" aria-current="page">Planer für schwankendes Einkommen</a><a href="/de/stundensatz-nach-beruf/">Stundensatz nach Beruf</a></nav>
 <select id="lang" aria-label="Sprache"><option value="/irregular-income/">English</option><option value="/tr/duzensiz-gelir/">Türkçe</option><option value="/de/unregelmaessiges-einkommen/" selected>Deutsch</option><option value="/es/ingresos-irregulares/">Español</option><option value="/fr/revenus-irreguliers/">Français</option><option value="/pt/renda-variavel/">Português</option></select>
 </div></header>
 <main class="wrap">
@@ -35,12 +35,13 @@
 <a class="btn" href="https://sinanozlem.gumroad.com/l/freelancer-finanz-set" rel="noopener" target="_blank">Set ansehen · 24 $</a></aside>
 <section class="txt"><h2>So wird gerechnet</h2><p>Sicheres Gehalt = Durchschnitt Ihrer 3 schwächsten Monate nach Steuern. In guten Monaten legen Sie den Überschuss auf ein Pufferkonto, in schwachen Monaten stocken Sie Ihr Gehalt daraus auf. Schwankung = Standardabweichung ÷ Durchschnitt.</p>
 <h2>FAQ</h2><details><summary>Warum sollte ich mir ein festes Gehalt zahlen?</summary><p>Ein fester Monatsbetrag macht private Budgetplanung möglich. Das Geschäftskonto fängt die Schwankungen ab, und ein schwacher Monat wird nicht zur privaten Krise.</p></details><details><summary>Wie groß sollte mein Puffer sein?</summary><p>Beginnen Sie mit 3 Monaten privater Ausgaben. Schwankt Ihr Einkommen um mehr als 40 %, peilen Sie 6 Monate an.</p></details><details><summary>Werden meine Daten gespeichert oder übertragen?</summary><p>Nein. Alles läuft in Ihrem Browser, Ihre Zahlen bleiben auf Ihrem Gerät.</p></details>
-<p>Weiteres kostenloses Tool: <a href="/de/">Stundensatz-Rechner</a></p></section>
+<p>Weiteres kostenloses Tool: <a href="/de/">Stundensatz-Rechner</a></p>
+<h2>Weitere Berufe</h2><ul class="profs"><li><a href="/de/webentwickler-stundensatz/">Webentwickler</a></li><li><a href="/de/grafikdesigner-stundensatz/">Grafikdesigner</a></li><li><a href="/de/texter-honorar/">Texter / Content-Writer</a></li><li><a href="/de/uebersetzer-wortpreis/">Übersetzer</a></li><li><a href="/de/videoeditor-stundensatz/">Videoeditor / Cutter</a></li><li><a href="/de/fotograf-preise/">Fotograf</a></li><li><a href="/de/social-media-manager-stundensatz/">Social-Media-Manager</a></li><li><a href="/de/virtuelle-assistenz-stundensatz/">Virtuelle Assistenz</a></li></ul></section>
 <p class="disc">Dieses Tool dient nur der allgemeinen Information und ist keine Steuer-, Rechts- oder Finanzberatung. Für die Einhaltung der steuerlichen und rechtlichen Vorschriften Ihres Landes sind allein Sie verantwortlich.</p>
 <button id="install" class="ghost" hidden>App installieren</button>
 </main>
 <footer class="wrap foot">© Freelancer Stundensatz-Rechner</footer>
-<script>window.CFG={"kind": "income", "locale": "de-DE", "cur": "EUR", "yes": "Ja", "no": "Noch nicht: Puffer aufbauen oder Satz erhöhen", "defaults": {"net": 45000, "exp": 6000, "tax": 35, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1500, "itax": 35, "months": [3800, 5600, 2400, 4900, 6900, 3500, 2100, 6300, 4700, 4200, 2900, 5400]}, "key": "fr-de-income"};</script>
-<script src="/app.js?v=e8a4f95a" defer></script>
+<script>window.CFG={"kind": "income", "mode": null, "locale": "de-DE", "cur": "EUR", "yes": "Ja", "no": "Noch nicht: Puffer aufbauen oder Satz erhöhen", "defaults": {"net": 45000, "exp": 6000, "tax": 35, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1500, "itax": 35, "months": [3800, 5600, 2400, 4900, 6900, 3500, 2100, 6300, 4700, 4200, 2900, 5400]}, "key": "fr-de-income"};</script>
+<script src="/app.js?v=b354140b" defer></script>
 </body>
 </html>

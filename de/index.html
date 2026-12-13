@@ -13,14 +13,14 @@
 <meta name="theme-color" content="#2F4F6F">
 <link rel="manifest" href="/de/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/app.css?v=e8a4f95a">
+<link rel="stylesheet" href="/app.css?v=b354140b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Stundensatz-Rechner für Freelancer", "url": "https://freelancer.pranatalents.com/de/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "de-DE", "description": "Kostenloser Stundensatz-Rechner für Freelancer und Selbstständige: Wunsch-Nettoeinkommen, Kosten, Steuern und Urlaub eingeben und den Mindest-Stunden- und Tagessatz erhalten. Ohne Anmeldung, offline nutzbar.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum ist mein Stundensatz höher als mein früheres Gehalt pro Stunde?", "acceptedAnswer": {"@type": "Answer", "text": "Als Freelancer zahlen Sie Steuern, Ausstattung, Versicherungen und Urlaub selbst, und nur ein Teil Ihrer Arbeitszeit ist abrechenbar. Der Satz muss all das decken und liegt daher meist beim 1,5- bis 2,5-Fachen eines Angestelltenlohns."}}, {"@type": "Question", "name": "Welchen abrechenbaren Anteil soll ich nehmen?", "acceptedAnswer": {"@type": "Answer", "text": "Die meisten Freelancer rechnen 50–70 % ihrer Arbeitszeit ab. Wenn Sie gerade starten oder viel Zeit in Akquise stecken, nehmen Sie 50 % oder weniger."}}, {"@type": "Question", "name": "Werden meine Daten gespeichert oder übertragen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Alles wird in Ihrem Browser berechnet. Ihre letzten Eingaben bleiben nur auf Ihrem eigenen Gerät gespeichert."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/de/">Freelancer Stundensatz-Rechner</a>
-<nav><a href="/de/" aria-current="page">Stundensatz-Rechner</a><a href="/de/unregelmaessiges-einkommen/">Planer für schwankendes Einkommen</a></nav>
+<nav><a href="/de/" aria-current="page">Stundensatz-Rechner</a><a href="/de/unregelmaessiges-einkommen/">Planer für schwankendes Einkommen</a><a href="/de/stundensatz-nach-beruf/">Stundensatz nach Beruf</a></nav>
 <select id="lang" aria-label="Sprache"><option value="/">English</option><option value="/tr/">Türkçe</option><option value="/de/" selected>Deutsch</option><option value="/es/">Español</option><option value="/fr/">Français</option><option value="/pt/">Português</option></select>
 </div></header>
 <main class="wrap">
@@ -35,12 +35,13 @@
 <a class="btn" href="https://sinanozlem.gumroad.com/l/freelancer-finanz-set" rel="noopener" target="_blank">Set ansehen · 24 $</a></aside>
 <section class="txt"><h2>So wird gerechnet</h2><p>Gewinn vor Steuern = Netto ÷ (1 − Steuerquote). Umsatz = (Gewinn + Kosten) × (1 + Puffer). Abrechenbare Stunden = (52 − freie Wochen) × Wochenstunden × abrechenbarer Anteil. Stundensatz = Umsatz ÷ abrechenbare Stunden.</p>
 <h2>FAQ</h2><details><summary>Warum ist mein Stundensatz höher als mein früheres Gehalt pro Stunde?</summary><p>Als Freelancer zahlen Sie Steuern, Ausstattung, Versicherungen und Urlaub selbst, und nur ein Teil Ihrer Arbeitszeit ist abrechenbar. Der Satz muss all das decken und liegt daher meist beim 1,5- bis 2,5-Fachen eines Angestelltenlohns.</p></details><details><summary>Welchen abrechenbaren Anteil soll ich nehmen?</summary><p>Die meisten Freelancer rechnen 50–70 % ihrer Arbeitszeit ab. Wenn Sie gerade starten oder viel Zeit in Akquise stecken, nehmen Sie 50 % oder weniger.</p></details><details><summary>Werden meine Daten gespeichert oder übertragen?</summary><p>Nein. Alles wird in Ihrem Browser berechnet. Ihre letzten Eingaben bleiben nur auf Ihrem eigenen Gerät gespeichert.</p></details>
-<p>Weiteres kostenloses Tool: <a href="/de/unregelmaessiges-einkommen/">Planer für schwankendes Einkommen</a></p></section>
+<p>Weiteres kostenloses Tool: <a href="/de/unregelmaessiges-einkommen/">Planer für schwankendes Einkommen</a></p>
+<h2>Weitere Berufe</h2><ul class="profs"><li><a href="/de/webentwickler-stundensatz/">Webentwickler</a></li><li><a href="/de/grafikdesigner-stundensatz/">Grafikdesigner</a></li><li><a href="/de/texter-honorar/">Texter / Content-Writer</a></li><li><a href="/de/uebersetzer-wortpreis/">Übersetzer</a></li><li><a href="/de/videoeditor-stundensatz/">Videoeditor / Cutter</a></li><li><a href="/de/fotograf-preise/">Fotograf</a></li><li><a href="/de/social-media-manager-stundensatz/">Social-Media-Manager</a></li><li><a href="/de/virtuelle-assistenz-stundensatz/">Virtuelle Assistenz</a></li></ul></section>
 <p class="disc">Dieses Tool dient nur der allgemeinen Information und ist keine Steuer-, Rechts- oder Finanzberatung. Für die Einhaltung der steuerlichen und rechtlichen Vorschriften Ihres Landes sind allein Sie verantwortlich.</p>
 <button id="install" class="ghost" hidden>App installieren</button>
 </main>
 <footer class="wrap foot">© Freelancer Stundensatz-Rechner</footer>
-<script>window.CFG={"kind": "rate", "locale": "de-DE", "cur": "EUR", "yes": "Ja", "no": "Noch nicht: Puffer aufbauen oder Satz erhöhen", "defaults": {"net": 45000, "exp": 6000, "tax": 35, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1500, "itax": 35, "months": [3800, 5600, 2400, 4900, 6900, 3500, 2100, 6300, 4700, 4200, 2900, 5400]}, "key": "fr-de-rate"};</script>
-<script src="/app.js?v=e8a4f95a" defer></script>
+<script>window.CFG={"kind": "rate", "mode": null, "locale": "de-DE", "cur": "EUR", "yes": "Ja", "no": "Noch nicht: Puffer aufbauen oder Satz erhöhen", "defaults": {"net": 45000, "exp": 6000, "tax": 35, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1500, "itax": 35, "months": [3800, 5600, 2400, 4900, 6900, 3500, 2100, 6300, 4700, 4200, 2900, 5400]}, "key": "fr-de-rate"};</script>
+<script src="/app.js?v=b354140b" defer></script>
 </body>
 </html>

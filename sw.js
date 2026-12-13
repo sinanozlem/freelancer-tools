@@ -1,4 +1,4 @@
-var CACHE = "fr-e8a4f95a", ASSETS = ["/", "/irregular-income/", "/tr/", "/tr/duzensiz-gelir/", "/de/", "/de/unregelmaessiges-einkommen/", "/es/", "/es/ingresos-irregulares/", "/fr/", "/fr/revenus-irreguliers/", "/pt/", "/pt/renda-variavel/", "/app.js?v=e8a4f95a", "/app.css?v=e8a4f95a", "/icons/icon-192.png", "/icons/icon-512.png"];
+var CACHE = "fr-b354140b", ASSETS = ["/", "/irregular-income/", "/rates-by-profession/", "/tr/", "/tr/duzensiz-gelir/", "/tr/meslege-gore-ucret/", "/de/", "/de/unregelmaessiges-einkommen/", "/de/stundensatz-nach-beruf/", "/es/", "/es/ingresos-irregulares/", "/es/tarifas-por-profesion/", "/fr/", "/fr/revenus-irreguliers/", "/fr/tarifs-par-metier/", "/pt/", "/pt/renda-variavel/", "/pt/precos-por-profissao/", "/app.js?v=b354140b", "/app.css?v=b354140b", "/icons/icon-192.png", "/icons/icon-512.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
 });

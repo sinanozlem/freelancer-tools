@@ -13,14 +13,14 @@
 <meta name="theme-color" content="#2F4F6F">
 <link rel="manifest" href="/es/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/app.css?v=e8a4f95a">
+<link rel="stylesheet" href="/app.css?v=b354140b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de tarifa por hora para freelancers", "url": "https://freelancer.pranatalents.com/es/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "description": "Calculadora gratuita de tarifas para freelancers y autónomos: introduce el ingreso neto que quieres, tus gastos, impuestos y vacaciones y obtén tu tarifa mínima por hora y por día. Sin registro, funciona sin conexión.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Por qué mi tarifa sale más alta que mi antiguo sueldo por hora?", "acceptedAnswer": {"@type": "Answer", "text": "Como freelancer pagas tus impuestos, tu equipo y tus vacaciones, y solo puedes facturar una parte de tu tiempo. La tarifa tiene que cubrirlo todo, por eso suele ser entre 1,5 y 2,5 veces el sueldo por hora de un empleado."}}, {"@type": "Question", "name": "¿Qué porcentaje facturable debo usar?", "acceptedAnswer": {"@type": "Answer", "text": "La mayoría de freelancers factura entre el 50 y el 70 % de sus horas. Si estás empezando o dedicas mucho tiempo a buscar clientes, usa un 50 % o menos."}}, {"@type": "Question", "name": "¿Se guardan o se envían mis datos?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo se calcula en tu navegador. Tus últimos valores solo se guardan en tu propio dispositivo para que no tengas que escribirlos otra vez."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/es/">Calculadora de tarifas freelance</a>
-<nav><a href="/es/" aria-current="page">Calculadora de tarifa por hora</a><a href="/es/ingresos-irregulares/">Planificador de ingresos irregulares</a></nav>
+<nav><a href="/es/" aria-current="page">Calculadora de tarifa por hora</a><a href="/es/ingresos-irregulares/">Planificador de ingresos irregulares</a><a href="/es/tarifas-por-profesion/">Tarifas por profesión</a></nav>
 <select id="lang" aria-label="Idioma"><option value="/">English</option><option value="/tr/">Türkçe</option><option value="/de/">Deutsch</option><option value="/es/" selected>Español</option><option value="/fr/">Français</option><option value="/pt/">Português</option></select>
 </div></header>
 <main class="wrap">
@@ -35,12 +35,13 @@
 <a class="btn" href="https://sinanozlem.gumroad.com/l/kit-finanzas-freelancer" rel="noopener" target="_blank">Ver el kit · 24 US$</a></aside>
 <section class="txt"><h2>Cómo se calcula</h2><p>Beneficio antes de impuestos = neto ÷ (1 − tipo impositivo). Facturación = (beneficio + gastos) × (1 + margen). Horas facturables = (52 − semanas libres) × horas semanales × porcentaje facturable. Tarifa por hora = facturación ÷ horas facturables.</p>
 <h2>FAQ</h2><details><summary>¿Por qué mi tarifa sale más alta que mi antiguo sueldo por hora?</summary><p>Como freelancer pagas tus impuestos, tu equipo y tus vacaciones, y solo puedes facturar una parte de tu tiempo. La tarifa tiene que cubrirlo todo, por eso suele ser entre 1,5 y 2,5 veces el sueldo por hora de un empleado.</p></details><details><summary>¿Qué porcentaje facturable debo usar?</summary><p>La mayoría de freelancers factura entre el 50 y el 70 % de sus horas. Si estás empezando o dedicas mucho tiempo a buscar clientes, usa un 50 % o menos.</p></details><details><summary>¿Se guardan o se envían mis datos?</summary><p>No. Todo se calcula en tu navegador. Tus últimos valores solo se guardan en tu propio dispositivo para que no tengas que escribirlos otra vez.</p></details>
-<p>Otra herramienta gratuita: <a href="/es/ingresos-irregulares/">Planificador de ingresos irregulares</a></p></section>
+<p>Otra herramienta gratuita: <a href="/es/ingresos-irregulares/">Planificador de ingresos irregulares</a></p>
+<h2>Otras profesiones</h2><ul class="profs"><li><a href="/es/tarifa-desarrollador-web/">Desarrollador web</a></li><li><a href="/es/tarifa-disenador-grafico/">Diseñador gráfico</a></li><li><a href="/es/tarifa-redactor/">Redactor / copywriter</a></li><li><a href="/es/tarifa-traductor/">Traductor</a></li><li><a href="/es/tarifa-editor-video/">Editor de vídeo</a></li><li><a href="/es/tarifa-fotografo/">Fotógrafo</a></li><li><a href="/es/tarifa-community-manager/">Community manager</a></li><li><a href="/es/tarifa-asistente-virtual/">Asistente virtual</a></li></ul></section>
 <p class="disc">Esta herramienta es solo informativa y no constituye asesoramiento fiscal, legal ni financiero. Eres el único responsable de cumplir las normas fiscales y legales de tu país.</p>
 <button id="install" class="ghost" hidden>Instalar app</button>
 </main>
 <footer class="wrap foot">© Calculadora de tarifas freelance</footer>
-<script>window.CFG={"kind": "rate", "locale": "es-ES", "cur": "EUR", "yes": "Sí", "no": "Todavía no: crea un colchón o sube tu tarifa", "defaults": {"net": 30000, "exp": 4000, "tax": 25, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1200, "itax": 25, "months": [2600, 3800, 1700, 3300, 4600, 2400, 1500, 4200, 3200, 2900, 2000, 3700]}, "key": "fr-es-rate"};</script>
-<script src="/app.js?v=e8a4f95a" defer></script>
+<script>window.CFG={"kind": "rate", "mode": null, "locale": "es-ES", "cur": "EUR", "yes": "Sí", "no": "Todavía no: crea un colchón o sube tu tarifa", "defaults": {"net": 30000, "exp": 4000, "tax": 25, "margin": 10, "off": 7, "hours": 40, "bill": 60, "mexp": 1200, "itax": 25, "months": [2600, 3800, 1700, 3300, 4600, 2400, 1500, 4200, 3200, 2900, 2000, 3700]}, "key": "fr-es-rate"};</script>
+<script src="/app.js?v=b354140b" defer></script>
 </body>
 </html>
